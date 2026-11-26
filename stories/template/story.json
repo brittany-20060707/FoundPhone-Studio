@@ -3,7 +3,7 @@
   "id": "ui-test-phone-v2",
   "title": "捡手机",
   "description": "仅用于界面测试，不含剧情",
-  "revision": 19,
+  "revision": 20,
   "phone": {
     "owner": "机主",
     "date": "2026-11-08",
@@ -151,6 +151,13 @@
       "phone": "",
       "bio": "",
       "avatar": "data:image/jpeg;base64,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"
+    },
+    {
+      "id": "wechat-jimmy",
+      "name": "小吉米",
+      "phone": "",
+      "avatar": "data:image/jpeg;base64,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",
+      "bio": ""
     }
   ],
   "chats": [
@@ -2234,6 +2241,281 @@
           "senderId": "owner",
           "time": "2026-11-05 17:16",
           "body": "博文...🤣🤣🤣",
+          "kind": "text",
+          "media": "",
+          "avatar": "uploads/owner-avatar.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wechat-jimmy-chat",
+      "app": "wechat",
+      "title": "小吉米",
+      "participants": [
+        "owner",
+        "wechat-jimmy"
+      ],
+      "messages": [
+        {
+          "id": "jimmy-jul15-1",
+          "senderId": "owner",
+          "time": "2026-07-15 18:35",
+          "body": "浚铭，刚刚你怎么又走神啦，是不是饿了",
+          "kind": "text",
+          "media": "",
+          "avatar": "uploads/owner-avatar.jpg"
+        },
+        {
+          "id": "jimmy-jul15-2",
+          "senderId": "owner",
+          "time": "2026-07-15 18:35",
+          "body": "我觉得陈浚铭有些时候还是要多为自己的将来做计划和铺路，好好思考一下自己到达想要专攻的领域和方向是什么",
+          "kind": "text",
+          "media": "",
+          "avatar": "uploads/owner-avatar.jpg"
+        },
+        {
+          "id": "jimmy-jul15-3",
+          "senderId": "wechat-jimmy",
+          "time": "2026-07-15 18:35",
+          "body": "张函瑞说话像我妈妈🤐",
+          "kind": "text",
+          "media": "",
+          "avatar": ""
+        },
+        {
+          "id": "jimmy-jul15-4",
+          "senderId": "owner",
+          "time": "2026-07-15 18:35",
+          "body": "诶哟，你不要嫌我啰嗦哈，陈浚铭，但是我就是想到了，还是觉得要和你说一下",
+          "kind": "text",
+          "media": "",
+          "avatar": "uploads/owner-avatar.jpg"
+        },
+        {
+          "id": "jimmy-jul15-5",
+          "senderId": "wechat-jimmy",
+          "time": "2026-07-15 18:35",
+          "body": "我知道啦张函瑞，你快和我去吃晚饭，你今天晚上不要不吃饭了嘛，你都好几天没吃晚饭了！",
+          "kind": "text",
+          "media": "",
+          "avatar": ""
+        },
+        {
+          "id": "jimmy-jul15-6",
+          "senderId": "owner",
+          "time": "2026-07-15 18:35",
+          "body": "好好，这就来了",
+          "kind": "text",
+          "media": "",
+          "avatar": "uploads/owner-avatar.jpg"
+        },
+        {
+          "id": "jimmy-sep12-1",
+          "senderId": "owner",
+          "time": "2026-09-12 21:13",
+          "body": "陈浚铭，我在抖音上刷到你语音，我的妈呀怎么变声变得这么多了张函瑞都根本认不到了",
+          "kind": "text",
+          "media": "",
+          "avatar": "uploads/owner-avatar.jpg"
+        },
+        {
+          "id": "jimmy-sep12-2",
+          "senderId": "wechat-jimmy",
+          "time": "2026-09-12 21:13",
+          "body": "😁😁😁",
+          "kind": "text",
+          "media": "",
+          "avatar": ""
+        },
+        {
+          "id": "jimmy-sep12-3",
+          "senderId": "owner",
+          "time": "2026-09-12 21:13",
+          "body": "我不清楚的吧声优来了",
+          "kind": "text",
+          "media": "",
+          "avatar": "uploads/owner-avatar.jpg"
+        },
+        {
+          "id": "jimmy-sep12-4",
+          "senderId": "wechat-jimmy",
+          "time": "2026-09-12 21:13",
+          "body": "而且你知道吧，你吉米哥又长高了，张函瑞叫哥哥 😁😁😁",
+          "kind": "text",
+          "media": "",
+          "avatar": ""
+        },
+        {
+          "id": "jimmy-sep12-5",
+          "senderId": "owner",
+          "time": "2026-09-12 21:13",
+          "body": "真是见到你要打你屁股哦，没大没小",
+          "kind": "text",
+          "media": "",
+          "avatar": "uploads/owner-avatar.jpg"
+        },
+        {
+          "id": "jimmy-sep12-6",
+          "senderId": "wechat-jimmy",
+          "time": "2026-09-12 21:13",
+          "body": "我去不早说",
+          "kind": "text",
+          "media": "",
+          "avatar": ""
+        },
+        {
+          "id": "jimmy-sep12-7",
+          "senderId": "wechat-jimmy",
+          "time": "2026-09-12 21:13",
+          "body": "错了嘿嘿嘿嘿",
+          "kind": "text",
+          "media": "",
+          "avatar": ""
+        },
+        {
+          "id": "jimmy-sep12-8",
+          "senderId": "owner",
+          "time": "2026-09-12 21:13",
+          "body": "但是按你的年龄和张函瑞过来人的经验来说，应该还没有完全结束，所以一定要继续好好保护嗓子哈陈吉米，少吃辣条你晓得噻",
+          "kind": "text",
+          "media": "",
+          "avatar": "uploads/owner-avatar.jpg"
+        },
+        {
+          "id": "jimmy-sep12-9",
+          "senderId": "wechat-jimmy",
+          "time": "2026-09-12 21:13",
+          "body": "😯",
+          "kind": "text",
+          "media": "",
+          "avatar": ""
+        },
+        {
+          "id": "jimmy-sep12-10",
+          "senderId": "wechat-jimmy",
+          "time": "2026-09-12 21:13",
+          "body": "🤔",
+          "kind": "text",
+          "media": "",
+          "avatar": ""
+        },
+        {
+          "id": "jimmy-sep12-11",
+          "senderId": "wechat-jimmy",
+          "time": "2026-09-12 21:13",
+          "body": "我尽量",
+          "kind": "text",
+          "media": "",
+          "avatar": ""
+        },
+        {
+          "id": "jimmy-sep22-1",
+          "senderId": "wechat-jimmy",
+          "time": "2026-09-22 21:58",
+          "body": "张函瑞",
+          "kind": "text",
+          "media": "",
+          "avatar": ""
+        },
+        {
+          "id": "jimmy-sep22-2",
+          "senderId": "wechat-jimmy",
+          "time": "2026-09-22 21:58",
+          "body": "要不要来跟我一起打瓦，你学一下，很好玩的，而且我可以带你😁",
+          "kind": "text",
+          "media": "",
+          "avatar": ""
+        },
+        {
+          "id": "jimmy-sep22-3",
+          "senderId": "owner",
+          "time": "2026-09-22 21:58",
+          "body": "😌张函瑞觉得学不来呢",
+          "kind": "text",
+          "media": "",
+          "avatar": "uploads/owner-avatar.jpg"
+        },
+        {
+          "id": "jimmy-sep22-4",
+          "senderId": "owner",
+          "time": "2026-09-22 21:58",
+          "body": "这种枪战游戏感觉张函瑞大概就是没有什么天分吧，可能颅内的相关神经并不发达",
+          "kind": "text",
+          "media": "",
+          "avatar": "uploads/owner-avatar.jpg"
+        },
+        {
+          "id": "jimmy-sep22-5",
+          "senderId": "wechat-jimmy",
+          "time": "2026-09-22 21:58",
+          "body": "哦哦，那好吧",
+          "kind": "text",
+          "media": "",
+          "avatar": ""
+        },
+        {
+          "id": "jimmy-oct18-1",
+          "senderId": "wechat-jimmy",
+          "time": "2026-10-18 00:07",
+          "body": "9″",
+          "kind": "audio",
+          "media": "",
+          "avatar": "",
+          "meta": {
+            "transcript": "生日快乐啊张函瑞！我靠刚刚打瓦打得太入迷了一看时间都过零点了，吓得我赶紧找个角落蹲着给你发语音"
+          }
+        },
+        {
+          "id": "jimmy-oct18-2",
+          "senderId": "owner",
+          "time": "2026-10-18 00:07",
+          "body": "哈哈哈哈哈哈没关系",
+          "kind": "text",
+          "media": "",
+          "avatar": "uploads/owner-avatar.jpg"
+        },
+        {
+          "id": "jimmy-oct18-3",
+          "senderId": "owner",
+          "time": "2026-10-18 00:07",
+          "body": "你快去打吧别被举报了陈浚铭",
+          "kind": "text",
+          "media": "",
+          "avatar": "uploads/owner-avatar.jpg"
+        },
+        {
+          "id": "jimmy-oct18-later-1",
+          "senderId": "wechat-jimmy",
+          "time": "2026-10-18 00:15",
+          "body": "诶对张桂源是不是跟你打电话呢",
+          "kind": "text",
+          "media": "",
+          "avatar": ""
+        },
+        {
+          "id": "jimmy-oct18-later-2",
+          "senderId": "wechat-jimmy",
+          "time": "2026-10-18 00:15",
+          "body": "函瑞哥你让他待会回来陪到我们哈 🥺🥺😭😭",
+          "kind": "text",
+          "media": "",
+          "avatar": ""
+        },
+        {
+          "id": "jimmy-oct18-later-3",
+          "senderId": "wechat-jimmy",
+          "time": "2026-10-18 00:15",
+          "body": "输惨喽",
+          "kind": "text",
+          "media": "",
+          "avatar": ""
+        },
+        {
+          "id": "jimmy-oct18-later-4",
+          "senderId": "owner",
+          "time": "2026-10-18 00:15",
+          "body": "🤭行",
           "kind": "text",
           "media": "",
           "avatar": "uploads/owner-avatar.jpg"
