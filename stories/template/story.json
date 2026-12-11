@@ -3,7 +3,7 @@
   "id": "ui-test-phone-v2",
   "title": "捡手机",
   "description": "仅用于界面测试，不含剧情",
-  "revision": 22,
+  "revision": 23,
   "phone": {
     "owner": "机主",
     "date": "2026-11-08",
@@ -384,7 +384,7 @@
           "media": "",
           "avatar": "uploads/jonathan-avatar.jpg",
           "meta": {
-            "unverifiedTranscript": "17岁生日快乐张函瑞！Happy birthday to our pretty boy. 就是你居然都17岁了，感觉时间过得好快啊，我们就是居然已经陪伴彼此那么那么久了你知道吧"
+            "transcript": "17岁生日快乐张函瑞！Happy birthday to our pretty boy. 就是你居然都17岁了，感觉时间过得好快啊，我们就是居然已经陪伴彼此那么那么久了你知道吧"
           }
         },
         {
@@ -396,7 +396,7 @@
           "media": "",
           "avatar": "uploads/jonathan-avatar.jpg",
           "meta": {
-            "unverifiedTranscript": "就是我感觉一定要发语音和你说这个生日快乐，因为就是 you know that you can hear my voice，然后就是，我出去玩，在很多地方，我给你带了很多很多礼物，就是等我们见面的时候我都带给你"
+            "transcript": "就是我感觉一定要发语音和你说这个生日快乐，因为就是 you know that you can hear my voice，然后就是，我出去玩，在很多地方，我给你带了很多很多礼物，就是等我们见面的时候我都带给你"
           }
         },
         {
@@ -408,7 +408,7 @@
           "media": "",
           "avatar": "uploads/jonathan-avatar.jpg",
           "meta": {
-            "unverifiedTranscript": "就是你17岁的这一年，我们也一起经历了很多，就是很有意义的经历，比如我们一起拍了戏，但是你知道吧，你在拍戏当时就总是不自信，然后我就感觉你总是在否定自己。oh my gosh why did you do that? 你就是很棒好吧，你演的真的很好，包括你的专业，真的就是 perfect you know bro, you have to trust yourself"
+            "transcript": "就是你17岁的这一年，我们也一起经历了很多，就是很有意义的经历，比如我们一起拍了戏，但是你知道吧，你在拍戏当时就总是不自信，然后我就感觉你总是在否定自己。oh my gosh why did you do that? 你就是很棒好吧，你演的真的很好，包括你的专业，真的就是 perfect you know bro, you have to trust yourself"
           }
         },
         {
@@ -420,7 +420,7 @@
           "media": "",
           "avatar": "uploads/jonathan-avatar.jpg",
           "meta": {
-            "unverifiedTranscript": "哦对了，但是，我和你说，就是我给你的那些就是不算生日礼物，只是我觉得很适合你，或者就是，给大家一起买的，然后一些东西，所以你想要什么生日礼物也可以和我说"
+            "transcript": "哦对了，但是，我和你说，就是我给你的那些就是不算生日礼物，只是我觉得很适合你，或者就是，给大家一起买的，然后一些东西，所以你想要什么生日礼物也可以和我说"
           }
         },
         {
