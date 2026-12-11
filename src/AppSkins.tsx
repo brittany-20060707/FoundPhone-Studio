@@ -86,7 +86,7 @@ function ItemMedia({ item }: { item: Item }) {
           gridTemplateRows: "1fr auto",
           alignItems: "center",
           gap: "8px 10px",
-          width: "min(270px, 66vw)",
+          width: "min(220px, calc(100vw - 150px))",
           padding: 10,
           borderRadius: 8,
           background: "linear-gradient(135deg, #f7f4f0, #e9e5df)",
@@ -126,7 +126,7 @@ function ItemMedia({ item }: { item: Item }) {
     );
   }
   if (item.kind === "audio") {
-    const transcript = item.meta?.transcript;
+    const transcript = item.meta?.transcript || item.meta?.unverifiedTranscript;
     return (
       <div className="skin-audio-message">
         <span className="skin-voice-note" aria-label={`语音消息 ${item.body}`}>
