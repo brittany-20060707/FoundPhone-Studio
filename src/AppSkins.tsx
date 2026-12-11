@@ -76,6 +76,55 @@ function Avatar({
 }
 function ItemMedia({ item }: { item: Item }) {
   const src = mediaSource(item.media);
+  if (item.kind === "audio" && item.meta?.shareType === "music") {
+    return (
+      <div
+        className="skin-music-share"
+        style={{
+          display: "grid",
+          gridTemplateColumns: "48px 1fr 18px",
+          gridTemplateRows: "1fr auto",
+          alignItems: "center",
+          gap: "8px 10px",
+          width: "min(270px, 66vw)",
+          padding: 10,
+          borderRadius: 8,
+          background: "linear-gradient(135deg, #f7f4f0, #e9e5df)",
+          color: "#222",
+          textAlign: "left",
+          whiteSpace: "normal",
+        }}
+      >
+        <span
+          aria-hidden="true"
+          style={{
+            gridRow: "1 / 3",
+            width: 48,
+            height: 48,
+            display: "grid",
+            placeItems: "center",
+            borderRadius: 5,
+            color: "#fff",
+            background: "linear-gradient(145deg, #263242, #977d78)",
+          }}
+        >
+          <Music size={23} />
+        </span>
+        <span style={{ minWidth: 0 }}>
+          <strong style={{ display: "block", fontSize: 14 }}>
+            {item.meta?.track || item.body}
+          </strong>
+          <span style={{ display: "block", fontSize: 12, opacity: 0.7 }}>
+            {item.meta?.artist || "歌曲"}
+          </span>
+        </span>
+        <span aria-hidden="true" style={{ fontSize: 16, opacity: 0.55 }}>↗</span>
+        <small style={{ gridColumn: "2 / 4", fontSize: 10, opacity: 0.65 }}>
+          音乐分享
+        </small>
+      </div>
+    );
+  }
   if (item.kind === "audio") {
     const transcript = item.meta?.transcript;
     return (
@@ -132,7 +181,12 @@ function MessageList({
           )}
           <button
             className="skin-bubble"
-            onClick={() => (creator ? onItem(i) : onRead(i.id))}
+            onClick={() => {
+              if (creator) onItem(i);
+              else if (i.meta?.shareType === "music" && i.meta?.url) {
+                window.open(i.meta.url, "_blank", "noopener,noreferrer");
+              } else onRead(i.id);
+            }}
           >
             {["image", "audio", "video"].includes(i.kind) ? (
               <ItemMedia item={i} />
